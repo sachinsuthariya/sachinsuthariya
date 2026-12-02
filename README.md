@@ -1,6 +1,6 @@
 # Hi, I'm Sachin 👋
 
-*Senior Full Stack Engineer building production AI systems with Node.js, TypeScript, and AWS.*
+*Software Engineer building production systems with Node.js, TypeScript, and AWS.*
 
 [LinkedIn](www.linkedin.com/in/sachin-suthariya-118975130) · [Email](mailto:sachinsuthariya@gmail.com)
 
