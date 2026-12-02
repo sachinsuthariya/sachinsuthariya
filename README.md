@@ -15,6 +15,9 @@
 ### Stack
 
 **Backend:** Node.js · TypeScript · NestJS · ExpressJS · PostgreSQL · DynamoDB
+
 **Frontend:** React · Angular
+
 **Cloud:** AWS · Docker · CI/CD
+
 **AI:** GenAI · RAG · ElevenLabs · n8n
