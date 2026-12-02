@@ -7,14 +7,14 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/sachinsuthariya">GitHub</a> ·
-  <a href="https://linkedin.com/in/sachin-suthariya-118975130">LinkedIn</a> ·
+  <a href="https://github.com/sachinsuthariya"><img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://linkedin.com/in/sachin-suthariya-118975130"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Focus-AI%20%26%20distributed%20systems-6D28D9?style=for-the-badge" alt="AI and distributed systems" />
   <img src="https://img.shields.io/badge/System%20design-111827?style=for-the-badge" alt="System Design" />
-  <img src="https://img.shields.io/badge/Cloude-DC2626?style=for-the-badge" alt="Cloud" />
+  <img src="https://img.shields.io/badge/Cloud-DC2626?style=for-the-badge" alt="Cloud" />
 </p>
 
 ---
