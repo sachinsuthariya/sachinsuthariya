@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Sachin 👋
 
-<!--
-**sachinsuthariya/sachinsuthariya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+*Senior Full Stack Engineer building production AI systems with Node.js, TypeScript and AWS.*
 
-Here are some ideas to get you started:
+[LinkedIn](www.linkedin.com/in/sachin-suthariya-118975130) · [Email](mailto:sachinsuthariya@gmail.com)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### About
+
+- 🛠️ 7+ years building scalable backends and full-stack products: AI-powered recruitment, healthcare SaaS, identity verification, document management, Digital Signage.
+- 🧠 Currently building **RAG pipelines and AI agents**.
+- 📫 Open to Senior Backend and Full Stack roles.
+
+### Stack
+
+**Backend:** Node.js · TypeScript · NestJS · ExpressJS · PostgreSQL · DynamoDB
+**Frontend:** React · Angular
+**Cloud:** AWS · Docker · CI/CD
+**AI:** GenAI · RAG · ElevenLabs · n8n
